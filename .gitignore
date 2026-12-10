@@ -1,0 +1,7 @@
+.vercel
+.env*
+.DS_Store
+page.html
+text.txt
+contact.jpg
+ref-imgs/
