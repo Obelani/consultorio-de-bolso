@@ -328,3 +328,10 @@ footer a{color:#F4D58D;font-weight:800}
   .ticker-track{animation:none}
   .btn{transition:none}
 }
+
+@media(max-width:760px){
+  .ticker{white-space:normal;text-align:center;line-height:1.35}
+  .ticker-track{display:block;width:auto;animation:none;padding:0 14px}
+  .ticker-track span{display:inline;padding:0}
+  .ticker-track span+span{display:none}
+}
